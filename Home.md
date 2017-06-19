@@ -12,3 +12,5 @@ The image can be requested in different size based on app needs. Below are the s
 `https://api.shuvayatra.org/v1/uploads/posts/board-pourakhi.jpg&width=640`
 * Return image with width 1024 pixels
 `https://api.shuvayatra.org/v1/uploads/posts/board-pourakhi.jpg&width=1024`
+
+The image request handle by NGINX with Image filter module. It cached the requested image in 24 hours to speed up performance on same image request.
